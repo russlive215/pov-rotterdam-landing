@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PoV Rotterdam - Proof of Vibes</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://js.stripe.com/v3/"></script>
+    <meta name="description" content="Discover Rotterdam Like a Local: The Ultimate Cultural Guide. PoV Rotterdam is your insider's guide to the Netherlands' most authentic city experience. We document Rotterdam's real cultural DNA through the eyes of local tastemakers, underground artists, and scene-shapers who define the city's unique vibe.">
+    <meta property="og:title" content="PoV Rotterdam">
+    <meta property="og:description" content="Discover Rotterdam Like a Local: The Ultimate Cultural Guide. PoV Rotterdam is your insider's guide to the Netherlands' most authentic city experience.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PoV Rotterdam">
+    <meta name="twitter:description" content="Discover Rotterdam Like a Local: The Ultimate Cultural Guide.">
+</head>
+<body>
+    <!-- Hero Section with Poster Design -->
+    <header class="hero-section">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1200&h=800&fit=crop" alt="Rotterdam cityscape" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="poster-text">
+                <h1 class="main-title">PROOF OF VIBES</h1>
+                <h2 class="city-title">ROTTERDAM</h2>
+                <p class="date-text">JULY 2025</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section class="about-section">
+            <div class="container">
+                <h2 class="section-title">Proof of Vibes: Documenting the World's Cultural DNA</h2>
+                <div class="about-content">
+                    <p class="about-text">
+                        Proof of Vibes is launching a magazine series that documents the authentic cultural DNA of cities worldwide — one city at a time. We capture what algorithms can't: <strong>grassroots perspectives, shared understanding, and cultural climate</strong> through the lens of real communities, tastemakers, and scene-shapers.
+                    </p>
+                    <p class="about-text">
+                        Our inaugural issue: Rotterdam — guest-edited by Charlie Koolhaas (artist, author, and urban observer), in partnership with OMI (Office for Metropolitan Information).
+                    </p>
+                    <p class="about-text highlight">
+                        This isn't just about buying a magazine. It's about building a global community that documents what matters.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guest Editor Section -->
+        <section class="editor-section">
+            <div class="container">
+                <h2 class="section-title">Guest Editor</h2>
+                <div class="editor-content">
+                    <div class="editor-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="Charlie Koolhaas">
+                    </div>
+                    <div class="editor-info">
+                        <h3 class="editor-name">Charlie Koolhaas</h3>
+                        <p class="editor-bio">
+                            Artist, photographer, and designer bringing unique perspective to Rotterdam's creative landscape.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What to Expect Section -->
+        <section class="expectations-section">
+            <div class="container">
+                <h2 class="section-title">What to Expect</h2>
+                <div class="expectations-grid">
+                    <div class="expectation-card">
+                        <h3>Interviews</h3>
+                        <p>Interviews with local tastemakers and scene-shapers.</p>
+                    </div>
+                    <div class="expectation-card">
+                        <h3>Photography</h3>
+                        <p>Beautiful photography showcasing Rotterdam's hidden gems.</p>
+                    </div>
+                    <div class="expectation-card">
+                        <h3>Recommendations</h3>
+                        <p>Curated recommendations for the city's best bars, restaurants, & more.</p>
+                    </div>
+                </div>
+                <blockquote class="quote">
+                    "More than a magazine — it's a cultural passport to the world's most authentic experiences."
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Purchase Section -->
+        <section class="purchase-section">
+            <div class="container">
+                <h2 class="section-title">Get Your Copy</h2>
+                <div class="purchase-content">
+                    <div class="magazine-info">
+                        <div class="magazine-preview">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=600&fit=crop" alt="PoV Rotterdam Magazine Cover" class="magazine-cover">
+                        </div>
+                        <div class="magazine-details">
+                            <h3 class="magazine-title">PoV Rotterdam Edition</h3>
+                            <p class="magazine-description">The inaugural issue of Proof of Vibes magazine, featuring Rotterdam's authentic cultural DNA through the lens of local tastemakers and scene-shapers.</p>
+                            <div class="price-info">
+                                <span class="price">€25.00</span>
+                                <span class="shipping-info">+ shipping</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-form-container">
+                        <form id="payment-form" class="payment-form">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="card-element">Card Information</label>
+                                <div id="card-element" class="stripe-element">
+                                    <!-- Stripe Elements will create form elements here -->
+                                </div>
+                                <div id="card-errors" role="alert" class="error-message"></div>
+                            </div>
+                            
+                            <button type="submit" id="submit-button" class="pay-button">
+                                <span id="button-text">Purchase Magazine - €25.00</span>
+                                <div id="spinner" class="spinner hidden"></div>
+                            </button>
+                        </form>
+                        
+                        <div class="payment-success hidden" id="payment-success">
+                            <h3>Payment Successful!</h3>
+                            <p>Thank you for your purchase. You'll receive a confirmation email shortly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Rotterdam Through Our Lens</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=400&h=300&fit=crop" alt="Art Gallery">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&h=300&fit=crop" alt="Music Scene">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&h=300&fit=crop" alt="Food Scene">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop" alt="Cityscape">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join the Party Section -->
+        <section class="party-section">
+            <div class="container">
+                <h2 class="section-title">Join the Party!</h2>
+                <div class="party-content">
+                    <div class="flyer-container">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=1200&fit=crop" alt="Proof of Vibes Rotterdam Edition Party Flyer" class="flyer-image">
+                    </div>
+                    <a href="https://partiful.com/e/wcx0bT8iEFhddv6cqdbw" target="_blank" rel="noopener noreferrer" class="cta-button">
+                        RSVP Now
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Proof of Vibes. Rotterdam, Netherlands.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" aria-label="Email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        <span>Email</span>
+                    </a>
+                    <a href="#" aria-label="Press Kit">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 7v14"></path>
+                            <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path>
+                        </svg>
+                        <span>Press Kit</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="payment.js"></script>
+</body>
+</html>

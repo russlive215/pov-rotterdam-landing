@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/process-payment.js": {
+      "maxDuration": 10
+    }
+  },
+  "env": {
+    "STRIPE_SECRET_KEY": "@stripe-secret-key"
+  }
+}
